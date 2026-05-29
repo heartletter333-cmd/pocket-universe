@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pocket Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mystery+Quest&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CANVAS: STAR FIELD ========== -->
+  <canvas id="starCanvas"></canvas>
+
+  <!-- ========== SECTION 1: LANDING ========== -->
+  <section id="landing" class="section landing-section">
+    <div class="landing-bg-glow glow-1"></div>
+    <div class="landing-bg-glow glow-2"></div>
+    <div class="landing-bg-glow glow-3"></div>
+
+    <!-- Floating planets deco -->
+    <div class="planet planet-sm planet-a"></div>
+    <div class="planet planet-md planet-b"></div>
+    <div class="planet planet-xs planet-c"></div>
+    <div class="planet planet-lg planet-d"></div>
+
+    <!-- Doodle stars -->
+    <div class="doodle-star ds-1">✦</div>
+    <div class="doodle-star ds-2">✧</div>
+    <div class="doodle-star ds-3">✦</div>
+    <div class="doodle-star ds-4">✧</div>
+    <div class="doodle-star ds-5">✦</div>
+
+    <div class="landing-content">
+      <div class="landing-badge">✦ A little universe made just for you ✦</div>
+      <h1 class="landing-title">Pocket<br/>Universe</h1>
+      <p class="landing-sub">Every star here carries a memory of us.<br/>Welcome home, Gia.</p>
+      <button class="btn-enter" id="btnEnter">
+        <span class="btn-star">✦</span> Enter Universe
+      </button>
+    </div>
+
+    <!-- Secret Star hidden on landing -->
+    <div class="secret-star" id="secretStar" title="Psst... click me!">★</div>
+  </section>
+
+  <!-- ========== FLOATING MINI-NAV ========== -->
+  <nav class="float-nav" id="floatNav">
+    <div class="float-nav-toggle" id="floatNavToggle" title="Navigate">
+      <span class="float-nav-icon">🌌</span>
+    </div>
+    <div class="float-nav-items">
+      <a class="float-nav-item" data-target="memories" title="Memories">
+        <span>📸</span>
+      </a>
+      <a class="float-nav-item" data-target="letter" title="Letter">
+        <span>💌</span>
+      </a>
+      <a class="float-nav-item" data-target="wishes" title="Wishes">
+        <span>⭐</span>
+      </a>
+    </div>
+  </nav>
+    </div>
+
+    <!-- Secret Star hidden on landing -->
+    <div class="secret-star" id="secretStar" title="Psst... click me!">★</div>
+  </section>
+
+  <!-- ========== SECTION 3: MEMORY CONSTELLATION ========== -->
+  <section id="memories" class="section memories-section">
+    <div class="section-glow glow-purple"></div>
+    <h2 class="section-title fade-in">Memory Constellation</h2>
+    <p class="section-sub fade-in">Stars connected by moments we shared.</p>
+
+    <div class="constellation-container fade-in">
+      <!-- SVG constellation lines -->
+      <svg class="constellation-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <line x1="20" y1="25" x2="50" y2="15" stroke="#A78BFA" stroke-width="0.3" stroke-dasharray="2,3" opacity="0.5"/>
+        <line x1="50" y1="15" x2="78" y2="30" stroke="#A78BFA" stroke-width="0.3" stroke-dasharray="2,3" opacity="0.5"/>
+        <line x1="78" y1="30" x2="65" y2="65" stroke="#A78BFA" stroke-width="0.3" stroke-dasharray="2,3" opacity="0.5"/>
+        <line x1="65" y1="65" x2="30" y2="75" stroke="#A78BFA" stroke-width="0.3" stroke-dasharray="2,3" opacity="0.5"/>
+        <line x1="30" y1="75" x2="20" y2="25" stroke="#A78BFA" stroke-width="0.3" stroke-dasharray="2,3" opacity="0.5"/>
+        <line x1="50" y1="15" x2="30" y2="75" stroke="#C4B5FD" stroke-width="0.2" stroke-dasharray="1,4" opacity="0.3"/>
+      </svg>
+
+      <!-- Polaroid memory cards -->
+      <div class="polaroid p1" data-index="0">
+        <div class="polaroid-img">
+          <img src="C:\Users\SINTA MUTIARA\Pocket Universe\pics\image1.jpg" alt="Memory 1" loading="lazy"/>
+        </div>
+        <div class="polaroid-caption">The First Time We Met</div>
+      </div>
+      <div class="polaroid p2" data-index="1">
+        <div class="polaroid-img">
+          <img src="C:\Users\SINTA MUTIARA\Pocket Universe\pics\image2.jpg" alt="Memory 2" loading="lazy"/>
+        </div>
+        <div class="polaroid-caption">Our Kid, Bibo</div>
+      </div>
+      <div class="polaroid p3" data-index="2">
+        <div class="polaroid-img">
+          <img src="C:\Users\SINTA MUTIARA\Pocket Universe\pics\image3.jpg" alt="Memory 3" loading="lazy"/>
+        </div>
+        <div class="polaroid-caption">Side by Side</div>
+      </div>
+      <div class="polaroid p4" data-index="3">
+        <div class="polaroid-img">
+          <img src="C:\Users\SINTA MUTIARA\Pocket Universe\pics\image4.jpg" alt="Memory 4" loading="lazy"/>
+        </div>
+        <div class="polaroid-caption">A Day Worth Saving</div>
+      </div>
+      <div class="polaroid p5" data-index="4">
+        <div class="polaroid-img">
+          <img src="C:\Users\SINTA MUTIARA\Pocket Universe\pics\image5.jpg" alt="Memory 5" loading="lazy"/>
+        </div>
+        <div class="polaroid-caption">If I Had To Choose One</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== SECTION 5: LETTER PLANET ========== -->
+  <section id="letter" class="section letter-section">
+    <div class="section-glow glow-violet"></div>
+    <h2 class="section-title fade-in">Letter Planet</h2>
+    <p class="section-sub fade-in">A message that traveled across the stars.</p>
+
+    <div class="letter-planet-wrapper fade-in">
+      <div class="letter-planet" id="letterPlanet">
+        <div class="letter-planet-glow"></div>
+        <div class="letter-planet-body">
+          <span class="letter-planet-icon">💌</span>
+          <span class="letter-planet-hint">tap to open</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Letter modal -->
+    <div class="letter-modal" id="letterModal">
+      <div class="letter-paper">
+        <button class="modal-close" data-modal="letterModal">✕</button>
+        <div class="letter-paper-header">
+          <div class="letter-stamp">✦</div>
+        </div>
+        <div class="letter-body">
+          <p class="letter-greeting">Dear Gia,</p>
+          <p>Thank you for being part of my universe.</p>
+          <p>Every memory, every laugh, and every moment means more than words can explain. You arrived like a comet; unexpected, brilliant, and leaving trails of light behind.</p>
+          <p>No matter where life takes us, you'll always have a place among my stars. This little universe? It exists because of you.</p>
+          <p class="letter-closing">With all the love in the cosmos,<br/><em>Your Universe.</em></p>
+        </div>
+        <div class="letter-paper-footer">
+          <div class="letter-wax-seal">♡</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: WISH GALAXY ========== -->
+  <section id="wishes" class="section wishes-section">
+    <div class="section-glow glow-blue"></div>
+    <h2 class="section-title fade-in">Wish Galaxy</h2>
+    <p class="section-sub fade-in">Every star carries a wish for you.</p>
+
+    <div class="wishes-field fade-in">
+      <div class="wish-star ws-1" data-wish="May happiness always find you, in the smallest and most unexpected moments.">
+        <div class="wish-star-inner">★</div>
+        <div class="wish-sparkle"></div>
+      </div>
+      <div class="wish-star ws-2" data-wish="May every dream you hold dear come true, one beautiful step at a time.">
+        <div class="wish-star-inner">★</div>
+        <div class="wish-sparkle"></div>
+      </div>
+      <div class="wish-star ws-3" data-wish="May every day bring new adventures that take your breath away.">
+        <div class="wish-star-inner">★</div>
+        <div class="wish-sparkle"></div>
+      </div>
+      <div class="wish-star ws-4" data-wish="May you always be surrounded by people who truly see you.">
+        <div class="wish-star-inner">★</div>
+        <div class="wish-sparkle"></div>
+      </div>
+      <div class="wish-star ws-5" data-wish="May your heart always find its way back to peace.">
+        <div class="wish-star-inner">★</div>
+        <div class="wish-sparkle"></div>
+      </div>
+      <div class="wish-star ws-6" data-wish="May you never forget how extraordinary you truly are.">
+        <div class="wish-star-inner">★</div>
+        <div class="wish-sparkle"></div>
+      </div>
+    </div>
+
+    <!-- Wish popup -->
+    <div class="wish-popup" id="wishPopup">
+      <div class="wish-card">
+        <button class="modal-close" data-modal="wishPopup">✕</button>
+        <div class="wish-card-icon">✦</div>
+        <p class="wish-card-text" id="wishText"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 8: FINAL MESSAGE ========== -->
+  <section id="final" class="section final-section">
+    <div class="final-glow g1"></div>
+    <div class="final-glow g2"></div>
+
+    <div class="final-content fade-in">
+      <div class="final-deco">✦ ✧ ✦</div>
+      <h2 class="final-title">No matter where life<br/>takes you,</h2>
+      <p class="final-sub">you'll always have a place<br/>in this little universe.</p>
+      <button class="btn-wish" id="btnWish">Make A Wish</button>
+    </div>
+
+    <!-- Confetti canvas -->
+    <canvas id="confettiCanvas"></canvas>
+  </section>
+
+  <!-- ========== MODALS: MEMORY POPUP ========== -->
+  <div class="modal-overlay" id="memoryModal">
+    <div class="modal-box memory-modal-box">
+      <button class="modal-close" data-modal="memoryModal">✕</button>
+      <div class="memory-modal-img">
+        <img id="memoryModalImg" src="" alt="" />
+      </div>
+      <div class="memory-modal-body">
+        <h3 id="memoryModalTitle"></h3>
+        <p id="memoryModalCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== MODAL: SECRET STAR ========== -->
+  <div class="modal-overlay" id="secretModal">
+    <div class="modal-box secret-modal-box">
+      <button class="modal-close" data-modal="secretModal">✕</button>
+      <div class="secret-reveal">
+        <div class="secret-magic-text">✨ Secret Memory Unlocked ✨</div>
+        <div class="secret-img-wrap">
+          <img src="https://picsum.photos/seed/secret/400/320" alt="Secret memory" />
+        </div>
+        <p class="secret-message">This one was always just for you. Hidden in the stars, waiting to be found. 💜</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
